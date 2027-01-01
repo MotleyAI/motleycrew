@@ -15,14 +15,14 @@
       "command": "npx",
       "args": [
         "-y",
-        "@modelcontextprotocol/server-sequential-thinking"
+        "@modelcontextprotocol/server-sequential-thinking@2.2.2"
       ]
     },
     "context7": {
       "command": "npx",
       "args": [
         "-y",
-        "@upstash/context7-mcp@latest"
+        "@upstash/context7-mcp@4.9.22"
       ]
     },
     "linear": {
@@ -34,7 +34,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@notionhq/notion-mcp-server"
+        "@notionhq/notion-mcp-server@2.7.0"
       ],
       "env": {
         "NOTION_TOKEN": "${NOTION_API_KEY}"
@@ -42,7 +42,9 @@
     },
     "notion-markdown": {
       "command": "npx",
-      "args": ["gwanli-mcp"],
+      "args": [
+        "gwanli-mcp@0.4.1"
+      ],
       "env": {
         "NOTION_TOKEN": "${NOTION_API_KEY}"
       }
